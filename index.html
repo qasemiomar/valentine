@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>For Yesha 💖</title>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+
+    .box {
+      background: white;
+      padding: 30px;
+      border-radius: 18px;
+      width: 320px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    h2 {
+      color: #ff4d6d;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 25px;
+      background: #ff4d6d;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="box" id="box">
+    <h2>Hey Yesha 💘</h2>
+    <p>I made something just for you</p>
+    <button onclick="openCard()">Open</button>
+  </div>
+
+  <script>
+    function openCard() {
+      document.getElementById("box").innerHTML = `
+        <h2>Happy Valentine’s Day 💖</h2>
+        <p>
+          Yesha,<br><br>
+          This little page is my way of saying
+          how special you are to me.<br><br>
+          I hope it makes you smile mere jaawn yeshu cutie . 
+        </p>
+        <p><strong>— From me ❤️</strong></p>
+      `;
+    }
+  </script>
+
+</body>
+</html>
